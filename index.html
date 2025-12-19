@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Burger</title>
+    <link rel="stylesheet" href="global.css">
+    <style>
+        section {
+            padding: 60px;
+        }
+
+        header {
+            width: 100%;
+            background-color: #3E3E3E;
+            height: 100vh;
+        }
+
+        nav {
+            padding: 10px 0;
+            border-bottom: 1px solid #747474;
+        }
+
+        nav .part1 {
+            width: 10%;
+        }
+
+        nav .part1 img {
+            width: 100%;
+            height: auto;
+        }
+
+        nav .part2 {
+            text-align: right;
+            margin-top: 35px
+        }
+
+        nav ul {
+            list-style: none;
+        }
+
+        nav ul li {
+            display: inline-block;
+            font-size: 20px;
+            font-weight: bold;
+            margin-right: 20px;
+            letter-spacing: 1.5px;
+        }
+
+        nav ul li a {
+            text-decoration: none;
+            font-size: 18px;
+            color: white;
+        }
+
+        header .content {
+            text-align: center;
+            color: white;
+            padding-top: 80px;
+        }
+
+        header .content img {
+            width: 200px;
+        }
+
+        header .content h1 {
+            font-size: 45px;
+            font-weight: lighter;
+            margin: 15px;
+        }
+
+        header .content p {
+            font-size: 20px;
+        }
+
+
+        #About {
+            background-color: #73281A;
+        }
+
+        #About .part1 {
+            padding: 80px 0;
+            color: white;
+            width: 50%;
+        }
+
+        #About .part1 h2 {
+            font-size: 70px;
+            font-weight: bolder;
+            letter-spacing: 1.5px;
+            text-align: center;
+            margin-bottom: 10px;
+        }
+
+        #About .part1 h4 {
+            text-align: center;
+        }
+
+        #About .part1 p {
+            text-align: left;
+            font-size: 18px;
+            line-height: 30px;
+            letter-spacing: 2px;
+            margin-top: 30px;
+            font-weight: lighter;
+
+        }
+
+        #About .part1 span {
+            background-color: #FF894F;
+            border-radius: 5px;
+            color: black;
+        }
+
+        #About .part2 {
+            width: 50%;
+        }
+
+        #About .part2 img {
+            width: 100%;
+            margin-top: 90px;
+            border-radius: 20px;
+        }
+
+        #Menu {
+            background-color: #3E3E3E;
+            color: white;
+        }
+
+        #Menu h2 {
+            margin-top: 35px;
+            font-size: 70px;
+            text-align: center;
+        }
+
+        #Menu .menu {
+            overflow: auto;
+        }
+
+        #Menu .burger {
+            width: 50%;
+            padding: 20px 40px;
+        }
+
+        #Menu .burger img {
+            width: 100%;
+            border-radius: 30px;
+            margin: auto;
+            display: block;
+        }
+
+        #Menu .burger h3 {
+            text-align: center;
+            margin-top: 15px;
+            font-size: 30px;
+            margin-bottom: 10px;
+        }
+
+        #Menu .burger ul {
+            list-style: square;
+            padding-left: 20px;
+            overflow: auto;
+        }
+
+        #Menu .burger ul li {
+            width: 25%;
+        }
+
+        #Book_Now {
+            background-color: #73281A;
+            color: white;
+        }
+
+        #Book_Now h2 {
+            text-align: center;
+            font-size: 70px;
+            margin-block: 35px;
+        }
+
+        #Book_Now form {
+            width: 40%;
+            margin: auto;
+        }
+
+        #Book_Now .input {
+            margin-bottom: 50px;
+        }
+
+        #Book_Now .input label {
+            display: block;
+            margin-bottom: 10px;
+        }
+
+        #Book_Now .input input,
+        #Book_Now .input textarea {
+            width: 100%;
+            padding: 10px;
+            border: none;
+            border-radius: 5px;
+        }
+
+        #Book_Now .input textarea {
+            resize: none;
+        }
+
+        #Book_Now button {
+            width: 100%;
+            display: block;
+            padding: 10px 20px;
+            border: 1px solid white;
+            border-radius: 10px;
+            background-color: transparent;
+            color: white;
+            font-size: 20px;
+            letter-spacing: 1.5px;
+            font-weight: 700;
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px 0;
+            background-color: #3E3E3E;
+            color: white;
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <nav>
+            <div class="container">
+                <div class="part1 float-left">
+                    <img src="images/head.png" alt="">
+                </div>
+                <div class="part2 float-right">
+                    <ul>
+                        <li><a href="#About">About</a></li>
+                        <li><a href="#Menu">Menu</a></li>
+                        <li><a href="#Book_Now">Book Now</a></li>
+                    </ul>
+                </div>
+                <div class="clear"></div>
+            </div>
+        </nav>
+        <div class="content">
+            <img src="images/burger.png" alt="">
+            <h1>Burger Food Take Away</h1>
+            <p>Tasting pleasure from the first bite</p>
+        </div>
+    </header>
+    <section id="About">
+        <div class="container">
+            <div class="part1 float-left">
+                <h2>About Us</h2>
+                <h4>Tradition since 2010</h4>
+                <p>The Catering was founded in blabla by Mr. Smith in lorem ipsum dolor sit amet, consectetur
+                    adipiscing
+                    elit consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna
+                    aliqua.
+                    Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo
+                    consequat. Duis aute iruredolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat
+                    nulla pariatur.We only use <span>seasonal</span> ingredients.</p>
+            </div>
+            <div class="part2 float-right">
+                <img src="images/burger1.jpg" alt="">
+            </div>
+            <div class="clear"></div>
+        </div>
+    </section>
+    <section id="Menu">
+        <div class="container">
+            <h2>Our Menu</h2>
+            <div class="menu">
+                <div class="burger float-left">
+                    <img src="images/menu1.jpg" alt="">
+                    <h3>Burger 1</h3>
+                    <ul>
+                        <li class="float-left">ingredient</li>
+                        <li class="float-left">ingredient</li>
+                        <li class="float-left">ingredient</li>
+                        <li class="float-left">ingredient</li>
+                        <li class="float-left">ingredient</li>
+                        <li class="float-left">ingredient</li>
+                    </ul>
+                    <div class="clear"></div>
+                </div>
+                <div class="burger float-left">
+                    <img src="images/menu2.jpg" alt="">
+                    <h3>Burger 2</h3>
+                    <ul>
+                        <li class="float-left">ingredient</li>
+                        <li class="float-left">ingredient</li>
+                        <li class="float-left">ingredient</li>
+                        <li class="float-left">ingredient</li>
+                        <li class="float-left">ingredient</li>
+                        <li class="float-left">ingredient</li>
+                    </ul>
+                    <div class="clear"></div>
+                </div>
+                <div class="burger float-left">
+                    <img src="images/menu3.jpg" alt="">
+                    <h3>Burger 3</h3>
+                    <ul>
+                        <li class="float-left">ingredient</li>
+                        <li class="float-left">ingredient</li>
+                        <li class="float-left">ingredient</li>
+                        <li class="float-left">ingredient</li>
+                        <li class="float-left">ingredient</li>
+                        <li class="float-left">ingredient</li>
+                    </ul>
+                    <div class="clear"></div>
+                </div>
+                <div class="burger float-left">
+                    <img src="images/menu4.jpg" alt="">
+                    <h3>Burger 4</h3>
+                    <ul>
+                        <li class="float-left">ingredient</li>
+                        <li class="float-left">ingredient</li>
+                        <li class="float-left">ingredient</li>
+                        <li class="float-left">ingredient</li>
+                        <li class="float-left">ingredient</li>
+                        <li class="float-left">ingredient</li>
+                    </ul>
+                    <div class="clear"></div>
+                </div>
+            </div>
+    </section>
+
+    <section id="Book_Now">
+        <div class="container">
+            <h2>Book Now</h2>
+            <form action="">
+                <div class="input">
+                    <label for="Name">Name : </label>
+                    <input type="text" id="Name" name="Name" autocomplete="off">
+                </div>
+                <div class="input">
+                    <label for="Count">How many people : </label>
+                    <input type="text" id="Count" name="Count" autocomplete="off">
+                </div>
+                <div class="input">
+                    <label for="Date">Date : </label>
+                    <input type="datetime-local" id="Date" name="Date">
+                </div>
+                <div class="input">
+                    <label for="Message">Message : </label>
+                    <textarea name="Message" id="Message" cols="30" rows="10"></textarea>
+                </div>
+                <button>Book</button>
+            </form>
+        </div>
+    </section>
+
+    <footer>
+        <p>© 2021 SemiCode, Ltd. | All Rights Reserved .</p>
+    </footer>
+</body>
+
+</html>
